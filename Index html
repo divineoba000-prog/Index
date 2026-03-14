@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You Left Something Behind</title>
+</head>
+
+<body style="margin:0; padding:0; background-color:#F4F4F4; font-family:Helvetica, Arial, sans-serif;">
+
+<!-- Watermark -->
+<div style="position:fixed; top:45%; left:10%; font-size:60px; color:rgba(0,0,0,0.08); transform:rotate(-30deg); z-index:9999; pointer-events:none; font-weight:bold;">
+DEMO ONLY
+</div>
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation" style="background-color:#F4F4F4; padding:30px 20px;">
+<tr>
+<td align="center">
+
+<table width="600" cellpadding="0" cellspacing="0" border="0" role="presentation" style="background-color:#FFFFFF; border-radius:8px; overflow:hidden;">
+
+<!-- Logo -->
+<tr>
+<td align="center" style="padding:30px 20px 20px 20px;">
+<img src="https://i.ibb.co/YFyKyd2t/Your-Brand-20260228-172627-0000.png" alt="Lumen Care Logo" style="display:block; border:0; max-width:180px; height:auto;">
+</td>
+</tr>
+
+<!-- Hero Image -->
+<tr>
+<td align="center" style="padding:0 20px 20px 20px;">
+<img src="https://i.ibb.co/Hf4BpfLd/pexels-media-7691161.jpg" alt="lumiQu" style="display:block; border:0; width:100%; max-width:560px; height:auto; border-radius:6px;">
+</td>
+</tr>
+
+<!-- Content -->
+<tr>
+<td style="padding:40px 40px 30px 40px; color:#333333; font-size:16px; line-height:1.7;">
+
+<h3 style="margin:0 0 15px 0; font-size:18px; font-weight:500; color:#1A1A1B;">
+Hi Daniel,
+</h3>
+
+<h2 style="margin:0 0 20px 0; font-size:24px; font-weight:600; color:#1A1A1B;">
+You Left lumiQu in Your Cart 🛒
+</h2>
+
+<p style="margin:0 0 18px 0;">
+We noticed you were just one step away from something special — and we didn’t want you to miss it.
+</p>
+
+<p style="margin:0 0 18px 0;">
+Your skin deserves care. It deserves attention. In the middle of busy days and endless responsibilities, self-care shouldn’t be the thing you postpone.
+</p>
+
+<h3 style="margin:0 0 15px 0; font-size:18px; font-weight:600; color:#1A1A1B;">
+Why Complete Your Order?
+</h3>
+
+<p style="margin:0 0 15px 0;">
+<strong>Don’t let dull skin win.</strong><br>
+Every day you wait is another day your skin misses the nourishment it needs to glow again ✨
+</p>
+
+<p style="margin:0 0 15px 0;">
+<strong>Slow down and care for yourself.</strong><br>
+Taking a few minutes daily can completely change how you look and feel. Confidence begins with how you treat yourself 💛
+</p>
+
+<p style="margin:0 0 20px 0;">
+<strong>You were almost there.</strong><br>
+Your cart is still saved and ready. All that’s left is one simple step — and your glow journey begins.
+</p>
+
+<p style="margin:0 0 20px 0;">
+We can’t promise this offer will stay forever, but we can promise your skin will thank you for finishing what you started 💧
+</p>
+
+</td>
+</tr>
+
+<!-- CTA -->
+<tr>
+<td align="center" style="padding:0 40px 40px 40px;">
+
+<table border="0" cellpadding="0" cellspacing="0" role="presentation">
+<tr>
+<td align="center" bgcolor="#1A1A1B" style="border-radius:4px;">
+<a href="https://lumencare.com" 
+style="display:block; padding:16px 32px; font-size:15px; font-weight:600; color:#FFFFFF; text-decoration:none;">
+RETURN TO YOUR CART
+</a>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- Footer -->
+<tr>
+<td align="center" style="padding:25px; background-color:#F9F9F9; font-size:13px; color:#777777; line-height:1.6;">
+
+<p style="margin:5px 0;">
+<a href="https://lumencare.com" style="color:#1A1A1B; text-decoration:none;">
+lumencare.com
+</a>
+</p>
+
+<p style="margin:5px 0;">
+<a href="mailto:support@lumencare.com" style="color:#1A1A1B; text-decoration:none;">
+support@lumencare.com
+</a>
+</p>
+
+<p style="margin:15px 0 5px 0;">
+You are receiving this email because you subscribed to Lumen Care.
+</p>
+
+<p style="margin:0;">
+<a href="#" style="color:#999999; text-decoration:none;">Unsubscribe</a>
+</p>
+
+<p style="margin:15px 0 0 0;">
+© 2026 Lumen Care. All rights reserved.
+</p>
+
+</td>
+</tr>
+
+</table>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
